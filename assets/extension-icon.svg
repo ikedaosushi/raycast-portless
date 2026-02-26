@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="80" fill="#1A1A2E"/>
+  <!-- Proxy/connection arrow -->
+  <circle cx="130" cy="256" r="60" fill="none" stroke="#4F8EF7" stroke-width="28"/>
+  <circle cx="382" cy="256" r="60" fill="none" stroke="#4F8EF7" stroke-width="28"/>
+  <!-- Arrow connecting them -->
+  <line x1="196" y1="256" x2="316" y2="256" stroke="#4F8EF7" stroke-width="28" stroke-linecap="round"/>
+  <polygon points="316,230 356,256 316,282" fill="#4F8EF7"/>
+  <!-- Port label at left circle -->
+  <text x="130" y="264" text-anchor="middle" font-family="monospace" font-size="40" font-weight="bold" fill="#4F8EF7">:p</text>
+  <!-- Globe dots at right circle -->
+  <text x="382" y="264" text-anchor="middle" font-family="monospace" font-size="36" font-weight="bold" fill="#7DDFB8">.lo</text>
+</svg>
